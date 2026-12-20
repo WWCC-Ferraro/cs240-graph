@@ -1,0 +1,21 @@
+{
+  // AI code suggestions are off in this course: see .vscode/settings.json.
+  "name": "CS 240 · JavaScript 2",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:24",
+  "customizations": {
+    "vscode": {
+      "extensions": [],
+      "settings": {
+        "github.copilot.enable": {
+          "*": false,
+          "javascript": false
+        },
+        "github.copilot.nextEditSuggestions.enabled": false,
+        "editor.inlineSuggest.enabled": false,
+        "chat.useAgentsMdFile": true,
+        "chat.agent.enabled": false
+      }
+    }
+  },
+  "postCreateCommand": "npm ci"
+}

@@ -1,0 +1,14 @@
+// This project's VS Code settings. Add your own below if you like, but keep
+// these, and never turn them back on in CS 240: they write your code before you have worked out what it should do.
+// Chat stays on and follows AGENTS.md. See "Using an AI assistant" in the
+// homework's instructions.
+{
+  "github.copilot.enable": {
+    "*": false,
+    "javascript": false
+  },
+  "github.copilot.nextEditSuggestions.enabled": false,
+  "editor.inlineSuggest.enabled": false,
+  "chat.useAgentsMdFile": true,
+  "chat.agent.enabled": false
+}
